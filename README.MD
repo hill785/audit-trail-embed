@@ -10,7 +10,7 @@
     Wallet Secondary: 0x65f01815D18787e975D3439f480d49e9cb8E98F2
     Royalties:        0x2260cDeDb644ADaEc54ff36d8C1EA83779256ab0
     Version: 1.1.0
-    License: Apache-2.0 + Sovereign Addendum (Sections A-M)
+    License: Proprietary with Commercial addendum "F" 
     Rights: ALL RIGHTS RESERVED · IP of G.DzubinskySnr · Sovereign Architect Studio™
 
 ---
